@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sale</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="header" id="headerTwo">
+    <audio id="myAudio" src="https://cdn.glitch.global/38b869e7-c9cb-4d73-82bb-977c7a4dabc8/song.mp3?v=1646122585618" loop="loop" autoplay="allowed"></audio>
+    <button id="myButton"><img src="https://img.icons8.com/dotty/344/playlist.png" alt="Play Button" width="100px" height="100px"></button>
+    <h1>We are finally open!</h1>
+</div>
+<div class="header">
+    <h2>Sale!</h2>
+</div>
+
+<div class="containerHead">
+    <div class="sale">
+        <div class="block">
+            <h3 class="days"></h3>
+            <h3 class="time">DAYS</h3>
+        </div>
+    </div>
+
+    <div class="sale">
+        <div class="block">
+            <h3 class="hours"></h3>
+            <h3 class="time">HOURS</h3>
+        </div>
+    </div>
+
+    <div class="sale">
+        <div class="block">
+            <h3 class="minutes"></h3>
+            <h3 class="time">MINUTES</h3>
+        </div>
+    </div>
+
+    <div class="sale">
+        <div class="block">
+            <h3 class="seconds"></h3>
+            <h3 class="time">SECONDS</h3>
+        </div>
+    </div>
+
+</div>
+<br>
+<div class="container">
+    <div class="item one selected">
+        <h4>Berta</h4>
+        <p class="par">interchangeable sectional sofa-bed with storage</p>
+        <p class="price"><del>5000$</del><ins> 4200$</ins></p>
+    </div>
+
+    <div class="item two">
+        <h4>Belgravia</h4>
+        <p class="par">sofa-bed with memory foam mattress</p>
+        <p class="price"><del>3500$</del><ins> 2800$</ins></p>
+    </div>
+
+    <div class="item three">
+        <h4>Foodien</h4>
+        <p class="par">recycled teak end table</p>
+        <p class="price"><del>3000$</del><ins> 2300$</ins></p>
+    </div>
+
+    <div class="item four">
+        <h4>Family</h4>
+        <p class="par">acacia wood dining table</p>
+        <p class="price"><del>4700$</del><ins> 3800$</ins></p>
+    </div>
+
+    <div class="item five">
+        <h4>Shean</h4>
+        <p class="par">tufted velvet sofa-bed</p>
+        <p class="price"><del>3900$</del><ins> 3000$</ins></p>
+    </div>
+
+    <div class="item six">
+        <h4>Rabia</h4>
+        <p class="par">tufted upholstered wingback queen size bed with storage</p>
+        <p class="price"><del>5000$</del><ins> 4000$</ins></p>
+    </div>
+</div>
+
+<div class="header">
+    <h3>Send us a message!</h3>
+</div>
+
+<!-- modify this form HTML and place wherever you want your form -->
+<form
+action="https://formspree.io/f/xzbordll"
+method="POST">
+<input type="hidden" name="_language" value="ru" />
+
+<div class="header"> 
+    <label>
+    Your email:
+    <input class="text-input" type="email" name="email" placeholder="Your email..." required="">
+    </label>
+</div>
+
+<div class="header">
+    <label>
+    Your message:
+    <textarea class="text-input" name="message" placeholder="Type your message..." required=""></textarea>
+    </label>
+</div>
+<br>
+
+<!-- your other form fields go here -->
+<div class="header">
+    <button class="btn" type="submit">Send</button>
+</div>
+</form>
+
+    <script src="script.js"></script>
+</body>
+</html>
